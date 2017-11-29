@@ -1,0 +1,5 @@
+The application, Visual Query Planner, is an Eclipse plugin used to convert SQL textual query plans into graphical form which makes it easier to read and analyze. It connects to the DBMS via JDBC, fetches textual query plans of a SQL query and then parses them into objects for presenting into a graphical format with nodes and branches. It utilized Eclipse Graphical Editing Framework, Data Tools Platform, Zest, JFace and various layout algorithms like spring, tree, radial and grid layout algorithms. 
+
+It has a dialog box to connect to DBMS, a text editor to input the query, explain button that connects to DB and fetches the query plan and then displays them in a graph form. Each node is an operator and nodes can be dragged and moved around. Clicking on a node displays properties of that particular operation such as cost, time etc. There is also a tree view where the operations can be expanded or collapsed.
+
+The graphical query plans can be archived to local file system for offline retrieval using Object serialization. There is also a compare utility which compares two query plans.
